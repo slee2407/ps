@@ -14,7 +14,7 @@
   .lane { position: absolute; left: -20px; right: -20px; height: 14px;
     background: repeating-linear-gradient(90deg, #ffffff 0 34px, #ff6b6b 34px 68px, #ffffff 68px 102px, #ffd166 102px 136px);
     border-radius: 7px; opacity: .85; }
-  .l1 { top: 300px; } .l2 { top: 1000px; }
+  .l1 { top: 400px; } .l2 { top: 1000px; }
   /* light ripples */
   .ripple { position: absolute; border-radius: 50%; border: 6px solid rgba(255,255,255,.25); }
   .r1 { width: 260px; height: 80px; left: 60px; top: 760px; }
@@ -22,13 +22,13 @@
   .r3 { width: 120px; height: 36px; left: 700px; top: 860px; }
 
   .tag {
-    position: absolute; top: 70px; left: 70px;
+    position: absolute; top: 100px; left: 70px;
     background: #ffffff; color: #1f8fd1; font-size: 40px;
     padding: 14px 30px; border-radius: 999px; box-shadow: 0 6px 0 rgba(0,0,0,.08);
   }
   .title {
-    position: absolute; top: 150px; left: 66px;
-    font-family: 'Black Han Sans', sans-serif; font-size: 150px; line-height: 1;
+    position: absolute; top: 190px; left: 66px;
+    font-family: 'Black Han Sans', sans-serif; font-size: 170px; line-height: 1;
     color: #ffffff; letter-spacing: -2px;
     text-shadow: 0 8px 0 #146fa8;
   }
@@ -41,7 +41,7 @@
   .panel .dot { width: 20px; height: 20px; border-radius: 50%; background: #ffb703; flex: none; }
   .panel .hl { color: #ee6f3a; }
   .ribbon {
-    position: absolute; left: 70px; top: 790px;
+    position: absolute; left: 70px; top: 520px;
     background: #ffd166; color: #1d3b53; font-size: 52px;
     padding: 20px 40px; border-radius: 26px; transform: rotate(-2deg);
     box-shadow: 0 10px 0 #e0a800;
@@ -49,7 +49,7 @@
   .foot {
     position: absolute; left: 76px; top: 920px; color: #ffffff; font-size: 40px; opacity: .95;
   }
-  .penguin { position: absolute; right: 40px; top: 400px; width: 400px; height: 520px; }
+  .penguin { position: absolute; right: 60px; top: 470px; width: 440px; height: 572px; }
 </style>
 </head>
 <body>
@@ -61,15 +61,7 @@
   <div class="tag">강남 개포동 · 어린이 수영</div>
   <div class="title">팀펭귄 수영</div>
 
-  <div class="panel">
-    <div class="row"><span class="dot"></span>입단 조건 · <span class="hl">평형 이상</span></div>
-    <div class="row"><span class="dot"></span>수업 시간 · 선수반 시간</div>
-    <div class="row"><span class="dot"></span>한 달 수강료 <span class="hl">총정리</span></div>
-    <div class="row" style="margin-bottom:0"><span class="dot"></span>주차 무료 · 셔틀 없음</div>
-  </div>
-
-  <div class="ribbon">유아체능단부터 선수반까지!</div>
-  <div class="foot">직접 다녀온 상담 후기</div>
+  <div class="ribbon">유아체능단부터 선수반까지</div>
 
   <!-- original penguin illustration -->
   <svg class="penguin" viewBox="0 0 400 520" xmlns="http://www.w3.org/2000/svg">

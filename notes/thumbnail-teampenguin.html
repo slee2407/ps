@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Jua&display=swap" rel="stylesheet">
+<style>
+  html, body { margin: 0; padding: 0; }
+  body { width: 1080px; height: 1080px; overflow: hidden; font-family: 'Jua', sans-serif; }
+  .card {
+    position: relative; width: 1080px; height: 1080px; overflow: hidden;
+    background: linear-gradient(180deg, #7fd3f7 0%, #3fb0e8 45%, #1f8fd1 100%);
+  }
+  /* lane ropes */
+  .lane { position: absolute; left: -20px; right: -20px; height: 14px;
+    background: repeating-linear-gradient(90deg, #ffffff 0 34px, #ff6b6b 34px 68px, #ffffff 68px 102px, #ffd166 102px 136px);
+    border-radius: 7px; opacity: .85; }
+  .l1 { top: 300px; } .l2 { top: 1000px; }
+  /* light ripples */
+  .ripple { position: absolute; border-radius: 50%; border: 6px solid rgba(255,255,255,.25); }
+  .r1 { width: 260px; height: 80px; left: 60px; top: 760px; }
+  .r2 { width: 180px; height: 56px; left: 820px; top: 380px; }
+  .r3 { width: 120px; height: 36px; left: 700px; top: 860px; }
+
+  .tag {
+    position: absolute; top: 70px; left: 70px;
+    background: #ffffff; color: #1f8fd1; font-size: 40px;
+    padding: 14px 30px; border-radius: 999px; box-shadow: 0 6px 0 rgba(0,0,0,.08);
+  }
+  .title {
+    position: absolute; top: 150px; left: 66px;
+    font-family: 'Black Han Sans', sans-serif; font-size: 150px; line-height: 1;
+    color: #ffffff; letter-spacing: -2px;
+    text-shadow: 0 8px 0 #146fa8;
+  }
+  .panel {
+    position: absolute; left: 70px; top: 380px; width: 560px;
+    background: #ffffff; border-radius: 40px; padding: 42px 44px;
+    box-shadow: 0 14px 0 rgba(20,111,168,.35);
+  }
+  .panel .row { display: flex; align-items: center; gap: 18px; font-size: 46px; color: #1d3b53; margin: 6px 0 14px; }
+  .panel .dot { width: 20px; height: 20px; border-radius: 50%; background: #ffb703; flex: none; }
+  .panel .hl { color: #ee6f3a; }
+  .ribbon {
+    position: absolute; left: 70px; top: 790px;
+    background: #ffd166; color: #1d3b53; font-size: 52px;
+    padding: 20px 40px; border-radius: 26px; transform: rotate(-2deg);
+    box-shadow: 0 10px 0 #e0a800;
+  }
+  .foot {
+    position: absolute; left: 76px; top: 920px; color: #ffffff; font-size: 40px; opacity: .95;
+  }
+  .penguin { position: absolute; right: 40px; top: 400px; width: 400px; height: 520px; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="lane l1"></div>
+  <div class="lane l2"></div>
+  <div class="ripple r1"></div><div class="ripple r2"></div><div class="ripple r3"></div>
+
+  <div class="tag">강남 개포동 · 어린이 수영</div>
+  <div class="title">팀펭귄 수영</div>
+
+  <div class="panel">
+    <div class="row"><span class="dot"></span>입단 조건 · <span class="hl">평형 이상</span></div>
+    <div class="row"><span class="dot"></span>수업 시간 · 선수반 시간</div>
+    <div class="row"><span class="dot"></span>한 달 수강료 <span class="hl">총정리</span></div>
+    <div class="row" style="margin-bottom:0"><span class="dot"></span>주차 무료 · 셔틀 없음</div>
+  </div>
+
+  <div class="ribbon">유아체능단부터 선수반까지!</div>
+  <div class="foot">직접 다녀온 상담 후기</div>
+
+  <!-- original penguin illustration -->
+  <svg class="penguin" viewBox="0 0 400 520" xmlns="http://www.w3.org/2000/svg">
+    <!-- water ring -->
+    <ellipse cx="200" cy="470" rx="190" ry="42" fill="#ffffff" opacity=".35"/>
+    <!-- body -->
+    <ellipse cx="200" cy="300" rx="150" ry="185" fill="#22313f"/>
+    <!-- belly -->
+    <ellipse cx="200" cy="330" rx="105" ry="140" fill="#ffffff"/>
+    <!-- head shape -->
+    <ellipse cx="200" cy="170" rx="125" ry="110" fill="#22313f"/>
+    <!-- face -->
+    <path d="M110 190 C110 120, 170 110, 200 150 C230 110, 290 120, 290 190 C290 245, 250 270, 200 270 C150 270, 110 245, 110 190 Z" fill="#ffffff"/>
+    <!-- goggles strap -->
+    <rect x="78" y="160" width="244" height="22" rx="11" fill="#ee6f3a"/>
+    <!-- goggles -->
+    <circle cx="160" cy="175" r="38" fill="#7fd3f7" stroke="#ee6f3a" stroke-width="12"/>
+    <circle cx="240" cy="175" r="38" fill="#7fd3f7" stroke="#ee6f3a" stroke-width="12"/>
+    <rect x="190" y="168" width="20" height="14" rx="6" fill="#ee6f3a"/>
+    <circle cx="165" cy="178" r="13" fill="#22313f"/>
+    <circle cx="245" cy="178" r="13" fill="#22313f"/>
+    <circle cx="170" cy="172" r="5" fill="#ffffff"/>
+    <circle cx="250" cy="172" r="5" fill="#ffffff"/>
+    <!-- beak -->
+    <path d="M180 222 Q200 250 220 222 Q200 214 180 222 Z" fill="#ffb703"/>
+    <!-- cheeks -->
+    <ellipse cx="135" cy="232" rx="16" ry="10" fill="#ff9aa2" opacity=".8"/>
+    <ellipse cx="265" cy="232" rx="16" ry="10" fill="#ff9aa2" opacity=".8"/>
+    <!-- swim cap -->
+    <path d="M85 150 C90 60, 310 60, 315 150 C260 120, 140 120, 85 150 Z" fill="#ffd166"/>
+    <circle cx="200" cy="72" r="14" fill="#ffffff"/>
+    <!-- flippers -->
+    <path d="M55 300 C10 330, 20 390, 70 380 C75 350, 70 320, 55 300 Z" fill="#22313f"/>
+    <path d="M345 300 C395 260, 400 200, 360 205 C350 240, 345 270, 345 300 Z" fill="#22313f"/>
+    <!-- feet -->
+    <ellipse cx="150" cy="482" rx="48" ry="20" fill="#ffb703"/>
+    <ellipse cx="250" cy="482" rx="48" ry="20" fill="#ffb703"/>
+    <!-- bubbles -->
+    <circle cx="372" cy="150" r="14" fill="none" stroke="#ffffff" stroke-width="5"/>
+    <circle cx="352" cy="100" r="9" fill="none" stroke="#ffffff" stroke-width="4"/>
+    <circle cx="380" cy="60" r="6" fill="none" stroke="#ffffff" stroke-width="3"/>
+  </svg>
+</div>
+</body>
+</html>
